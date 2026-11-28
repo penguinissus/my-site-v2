@@ -36,6 +36,19 @@ body {
     color: var(--nightText);
 }
 
+.main a {
+    color: var(--nightHighlight);
+}
+
+.highlight {
+    color: var(--nightHighlight);
+}
+
+.center a {
+    color: var(--nightText);
+    text-decoration: none;
+}
+
 .box {
     display: flex;
     flex-direction: row;
@@ -44,6 +57,13 @@ body {
     align-items: center;
     padding: 0 10px;
     justify-content: space-between;
+}
+
+.tank {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--nightHighlight);
+    padding: 10px 10px;
 }
 
 .box a {
