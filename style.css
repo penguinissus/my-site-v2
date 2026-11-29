@@ -87,7 +87,7 @@ h2 {
     flex-direction: column;
     border: 1px solid var(--nightHighlight);
     padding: 40px 40px;
-    gap: 2rem;
+    gap: 1.2rem;
 }
 
 .fish1 {
