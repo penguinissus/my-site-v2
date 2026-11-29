@@ -210,3 +210,10 @@ h2 {
     flex-direction: row;
     justify-content: space-between;
 }
+
+.now-line {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+}
