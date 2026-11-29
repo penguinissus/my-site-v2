@@ -227,3 +227,14 @@ h2 {
     justify-content: space-between;
     align-items: flex-end;
 }
+
+.box img {
+    filter: brightness(0) invert(1);
+    height: 15px;
+    padding-top: 5px;
+}
+
+.box button {
+    background: none;
+    border: none;
+}
